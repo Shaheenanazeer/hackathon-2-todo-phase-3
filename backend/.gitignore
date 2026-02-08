@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# SQLite / local DB (project uses Neon PostgreSQL only)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Alembic
+# Keep alembic/versions; ignore local state if any
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Testing
+.hypothesis/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build / dist
+dist/
+build/
+*.egg-info/
